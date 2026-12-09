@@ -1,6 +1,6 @@
 ---
 name: zero-dep-wizard
-description: Build multi-step browser-based assessment wizards with zero dependencies
+description: "Build multi-step browser-based assessment wizards with zero dependencies"
 version: 0.1.0
 ---
 

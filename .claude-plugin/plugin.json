@@ -1,0 +1,13 @@
+{
+  "name": "zero-dep-wizard",
+  "version": "1.0.0",
+  "description": "Helps Claude build a multi-step form, wizard or guided assessment that runs in the browser with plain JavaScript and no framework.",
+  "author": {
+    "name": "Justice E. Chase",
+    "url": "https://github.com/justice8096"
+  },
+  "license": "CC0-1.0",
+  "homepage": "https://github.com/justice8096/zero-dep-wizard",
+  "repository": "https://github.com/justice8096/zero-dep-wizard",
+  "keywords": ["forms", "wizard", "javascript", "accessibility", "frontend"]
+}
