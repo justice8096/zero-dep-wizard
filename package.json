@@ -1,5 +1,5 @@
 {
-  "name": "zero-dep-wizard",
+  "name": "@justice8096/zero-dep-wizard",
   "version": "1.0.0",
   "description": "Zero-dependency browser wizard/form framework with state persistence and theming",
   "type": "module",
@@ -14,7 +14,7 @@
     "test": "vitest run"
   },
   "author": "Justice E. Chase",
-  "license": "MIT",
+  "license": "CC0-1.0",
   "repository": {
     "type": "git",
     "url": "https://github.com/your-org/zero-dep-wizard.git"
